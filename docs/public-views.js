@@ -1,6 +1,6 @@
 (() => {
 // Replace ONLY with the public GoatCounter code (same for every site). Never use an API token.
-const code = 'SUBSTITUIR_CODIGO_GOATCOUNTER';
+const code = 'agonising';
 const origin = 'https://agonisingbasher.github.io';
 const pages = new Map(Object.entries({
   "/ocarina-of-time-dsi/docs/site-development.html": "/ocarina/site-development",
